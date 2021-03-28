@@ -6,7 +6,8 @@ $ bundle exec ./bin/cure precures
 Commit changes
 
 ```
-$ git commit -m 'Bump version to x.x.x'
+$ git commit -m 'Bump version to vx.x.x'
+$ git tag vx.x.x
 ```
 
 Build spec file
