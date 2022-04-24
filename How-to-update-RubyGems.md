@@ -3,6 +3,11 @@ check behavior
 $ bundle exec ./bin/cure precures
 ```
 
+update version
+```
+$ vim lib/cureutils/version.rb
+```
+
 Commit changes
 
 ```
